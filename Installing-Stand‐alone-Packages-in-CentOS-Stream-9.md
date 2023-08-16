@@ -45,7 +45,7 @@ EOF
 ## Install packages
 
 ```bash
-dnf install -y spdk-*.rpm python3-pip python3-rados
+dnf install --releasever=9 -y spdk-*.rpm python3-pip python3-rados
 pip install ceph_nvmeof-*-py3-none-any.whl
 ```
 
